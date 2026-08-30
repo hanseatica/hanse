@@ -1,0 +1,15 @@
+[package]
+name = "hanse"
+version = "0.1.0"
+edition = "2024"
+description = "One standard interface for brokerage accounts — unified positions, balances, and history across brokers"
+license = "MIT"
+repository = "https://github.com/hanseatica/hanse"
+readme = "README.md"
+keywords = ["broker", "trading", "portfolio", "finance", "ibkr"]
+categories = ["finance", "api-bindings"]
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+rust_decimal = { version = "1", default-features = false, features = ["std"] }
+thiserror = "2"
